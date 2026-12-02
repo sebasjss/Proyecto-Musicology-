@@ -13,5 +13,39 @@ header{
  display: flex;
  justify-content: space-between;
  align-items: center;
- 
+}
+.hero{
+    background-image: url(../assets/images/pic02.png);
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-left: 40px ;
+    padding-bottom: 40px;
+    box-sizing: border-box;
+}
+.hero-content{
+    max-width: 500px;
+    color: #ffffff;
+}
+.hero-content h1{
+    font-size: 70px;
+    font-weight: normal;
+}
+.hero-content p{
+    font-size: 22px;
+    margin-bottom:30px ;
+
+}
+.hero-content button{
+    background-color: #ff6309;
+    color: #ffffff;
+    font-family: Oswald;  
+    font-size: 20px;
+    display:flex;
+    display: inline-block;
+    text-decoration: none;
+    padding: 15px 50px ;
 }
